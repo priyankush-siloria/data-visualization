@@ -3,6 +3,8 @@ import csv
 import json
 import ast
 
+import utils.transport
+import utils.session
 data = {}
 with open('ViatorTags.csv', 'r') as file:
     reader = csv.DictReader(file)
